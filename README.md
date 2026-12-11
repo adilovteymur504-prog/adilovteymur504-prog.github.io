@@ -1,10 +1,10 @@
 # Personal Portfolio Website
 
-Personal portfolio site built for **SITE 1101: Principles of Information Systems** (Fall 2026, Project 4).
+Personal portfolio site of **Teymur Adilov**, built for **SITE 1101: Principles of Information Systems** (Fall 2026, Project 4).
 It is a static site written in plain HTML, CSS and JavaScript, with no frameworks or build step, and hosted on GitHub Pages.
 
-- **Live site:** `https://<username>.github.io/<repo>/` *(added once Pages is enabled)*
-- **Repository:** `https://github.com/<username>/<repo>` *(added once pushed)*
+- **Live site:** https://adilovteymur504-prog.github.io/
+- **Repository:** https://github.com/adilovteymur504-prog/adilovteymur504-prog.github.io
 
 ## Pages
 
@@ -26,7 +26,7 @@ It is a static site written in plain HTML, CSS and JavaScript, with no framework
 ├── js/
 │   └── main.js         # Shared nav bar + footer, active link, mobile menu
 ├── assets/
-│   ├── images/         # Profile photo and other images
+│   ├── images/         # profile.jpg (Home) and profile-avatar.jpg (About crop)
 │   │   └── projects/   # Project screenshots
 │   └── icons/          # Favicon and extra icons
 └── README.md
@@ -47,8 +47,8 @@ Open `index.html` in a browser, or use the VS Code **Live Server** extension for
 1. Push the repository to GitHub (public).
 2. In the repository go to **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then save.
-4. After a minute the site is served at `https://<username>.github.io/<repo>/`
-   (or `https://<username>.github.io/` if the repository is named `<username>.github.io`).
+4. Because the repository is named `adilovteymur504-prog.github.io`, the site is served at the root address
+   https://adilovteymur504-prog.github.io/ a minute or two after each push to `main`.
 
 ## Privacy
 

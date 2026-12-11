@@ -8,9 +8,8 @@
 
 /* ---- Site settings: edit these values once, every page picks them up ---- */
 const SITE = {
-  ownerName: "Your Name", // TODO (Step 2): replace with your real name
-  // TODO (Step 2): replace with your repository URL, e.g. https://github.com/<username>/<repo>
-  repoUrl: "https://github.com/",
+  ownerName: "Teymur Adilov",
+  repoUrl: "https://github.com/adilovteymur504-prog/adilovteymur504-prog.github.io",
   // Pages listed in the nav bar. Add a new page here and it appears everywhere.
   pages: [
     { href: "index.html", label: "Home" },
