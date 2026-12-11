@@ -1,0 +1,8 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local notes and exported chats are kept out of the site repo unless you choose to add them
+*.log
