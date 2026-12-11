@@ -11,6 +11,7 @@
      8. Home hero
      9. About page
     10. Responsive (page-specific)
+    11. Projects page
    ========================================================================== */
 
 /* 1. Design tokens ------------------------------------------------------- */
@@ -433,5 +434,63 @@ img {
   .about-head {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+/* 11. Projects page ------------------------------------------------------ */
+.project-list {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: minmax(240px, 380px) 1fr;
+  gap: var(--space-4);
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+}
+
+/* Fixed frame so portrait and landscape photos line up; nothing is cropped */
+.project-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  background: #0b0d11;
+  border-radius: calc(var(--radius) - 4px);
+  overflow: hidden;
+}
+
+.project-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.project-media:hover img,
+.project-media:focus-visible img {
+  transform: scale(1.03);
+}
+
+.project-body h2 {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-2);
+}
+
+.project-body .tag-list {
+  margin-top: var(--space-2);
+}
+
+@media (max-width: 760px) {
+  .project-card {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+    padding: var(--space-2);
   }
 }
