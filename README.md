@@ -19,12 +19,13 @@ It is a static site written in plain HTML, CSS and JavaScript, with no framework
 ```
 .
 ├── index.html          # Home page
-├── about.html          # About page
+├── about.html          # About page (with the interactive circuit board)
 ├── projects.html       # Projects page
 ├── css/
 │   └── style.css       # Theme, layout, nav/footer, responsive rules
 ├── js/
-│   └── main.js         # Shared nav bar + footer, active link, mobile menu
+│   ├── main.js         # Shared nav bar + footer, active link, mobile menu
+│   └── circuit.js      # Interactive circuit board on the About page
 ├── assets/
 │   ├── images/         # profile.jpg (Home) and profile-avatar.jpg (About crop)
 │   │   └── projects/   # Project screenshots
@@ -49,6 +50,14 @@ Open `index.html` in a browser, or use the VS Code **Live Server** extension for
 3. Under **Build and deployment**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then save.
 4. Because the repository is named `adilovteymur504-prog.github.io`, the site is served at the root address
    https://adilovteymur504-prog.github.io/ a minute or two after each push to `main`.
+
+### Interactive circuit board (About page)
+
+The About page has a small PCB-style widget built by `js/circuit.js`.
+Each of the four switches (or keys `1`-`4`) powers a copper trace, lights its LED and shows a fact card:
+Programming, Hardware & Digital Logic, University & Academics, and Hands-on Projects.
+With all four on, the **SYSTEM ONLINE** LED and a short summary appear. Key `0` or the Reset button turns everything off.
+The card text lives in the `CIRCUITS` array at the top of the script; styles are in section 12 of `css/style.css`.
 
 ## Privacy
 
