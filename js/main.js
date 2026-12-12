@@ -32,7 +32,9 @@ const GITHUB_ICON = `
 /* Name of the file currently open, e.g. "about.html" ("" on the site root) */
 function currentPage() {
   const file = window.location.pathname.split("/").pop();
-  return file === "" ? "index.html" : file;
+  if (file === "") return "index.html";
+  // GitHub Pages also serves /about as about.html
+  return file.endsWith(".html") ? file : `${file}.html`;
 }
 
 function renderHeader() {
